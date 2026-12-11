@@ -1,0 +1,14 @@
+{
+  "name": "mt1-labexam",
+  "version": "1.0.0",
+  "description": "Employee Management Web Application - Node.js HTTP and Express REST API",
+  "type": "module",
+  "main": "expressApp.js",
+  "scripts": {
+    "start:http": "node httpServer.js",
+    "start:express": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
